@@ -1,0 +1,1 @@
+mymap func list = foldr (\x lst -> [func x] ++ lst) [] list

@@ -1,0 +1,1 @@
+position_n n list = map fst (filter (\(x,y) -> (mod y n == 0)) (zip list [1..(length list)]))

@@ -1,0 +1,1 @@
+data NestedList a = Singleton a | List [NestedList a]
